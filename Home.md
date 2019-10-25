@@ -6,28 +6,24 @@
 
 ## Sensors [https://github.com/wiredquill/cd101-docker/wiki/Sensors](https://github.com/wiredquill/cd101-docker/wiki/Sensors)
 
-https://github.com/wiredquill/cd101-docker/wiki/Sensors
-https://github.com/wiredquill/cd101-docker/wiki/Input
+## Input [https://github.com/wiredquill/cd101-docker/wiki/Input](https://github.com/wiredquill/cd101-docker/wiki/Input)
 
+## Translate [https://github.com/wiredquill/cd101-docker/wiki/Translate](https://github.com/wiredquill/cd101-docker/wiki/Translate) 
 
+## Lights [https://github.com/wiredquill/cd101-docker/wiki/Lights](https://github.com/wiredquill/cd101-docker/wiki/Lights)
 
+## Social [https://github.com/wiredquill/cd101-docker/wiki/Social](https://github.com/wiredquill/cd101-docker/wiki/Social)
 
-## Translate
+## News [https://github.com/wiredquill/cd101-docker/wiki/News](https://github.com/wiredquill/cd101-docker/wiki/News) 
 
-## Lights
+## Calendar/Mail [https://github.com/wiredquill/cd101-docker/wiki/Calendar](https://github.com/wiredquill/cd101-docker/wiki/Calendar)
 
-## Social
+## Amazon Alexa/Echo [https://github.com/wiredquill/cd101-docker/wiki/Alexa](https://github.com/wiredquill/cd101-docker/wiki/Alexa)
 
-## News
+## Weather [https://github.com/wiredquill/cd101-docker/wiki/Weather](https://github.com/wiredquill/cd101-docker/wiki/Weather)
 
-## Calendar/Mail
+## Camera [https://github.com/wiredquill/cd101-docker/wiki/Camera](https://github.com/wiredquill/cd101-docker/wiki/Camera)
 
-## Amazon Alexa/Echo
-
-## Weather
-
-## Camera
-
-## Dashboard/Grafana/Prometheus
+## Dashboard/Grafana/Prometheus [https://github.com/wiredquill/cd101-docker/wiki/Dashboard](https://github.com/wiredquill/cd101-docker/wiki/Dashboard)
 
 
