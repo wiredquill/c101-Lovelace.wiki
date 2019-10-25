@@ -11,8 +11,11 @@
 - alert/yellow - Displays a Message with black background and yellow text on all displays
 - alert/green - Displays a Message with Green background and white text on all displays
 
+## Lights - Change the state of a Light(s)
 - light/all - Turn on/off or change the State of all Lights
 - light/(#) - Turn on/off or change the State of an individual Light
+
+## Sensor
 
 # Group Overview
 
