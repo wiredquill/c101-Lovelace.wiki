@@ -3,6 +3,7 @@
 ## Challenges
 - Learn to read button input
 - Send Message based on input
+- Display IP address when a button is pressed
 - Create API that allow you to select what information is displayed on screen
 - Create API that allow you to select what the 'mode' of the system
 - Integrate Philips Hue Buttons
