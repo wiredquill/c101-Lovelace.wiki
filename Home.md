@@ -17,6 +17,10 @@
 
 ## Sensor
 
+- sensor/(#)/temp - Sends sensor temp data out on a channel specific to table number
+- sensor/(#)/humidity - Sends sensor temp data out on a channel specific to table number
+- sensor/(#)/pressure - Sends sensor temp data out on a channel specific to table number
+
 # Group Overview
 
 ## Display 
