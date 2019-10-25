@@ -6,7 +6,7 @@
 
 ### APIs Publish to
 
-- alerts/RYG  - Send alerts of tweets based on analytics
+- alert/RYG  - Send Red/Yellow/Green alerts w/ tweets based on analytics
 
 ## Challenges 
 
