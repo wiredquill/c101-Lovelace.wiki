@@ -15,9 +15,9 @@
 ### Challenges 
 - Display Message on Led Screen	Display Simple Message
 - Display change Message on Led Screen	Cover basics including Adding color and scroll speed
-- Display Message on a different table	
-- Display Msg on All screens	
-- Create API that allows anyone to display content a screen	Must include Table number and Mess
+- Create API that allows anyone to display content a screen	
+**Must include Table number and Message**
+- Create API that allows anyone to display content all screens
 
 - Support the Alert and Red/Yellow/Green Alert Msg API
 
@@ -27,12 +27,12 @@
 - Can you animate a single pixel running across all of the pixels on the display
 - Can you make an animated figure on the display
 - Can you move a pixel around the screen based on the joystick movement
-- Can you move a pixel around the display based on the movement of the Sense Hat
+- Can you move a pixel around the display based on the movement of the Sense Hat (Work with the Input team)
 
 ## Sensors
 
 ### API Out 
-- **ledMsg/tables/**_(#)_ - Displays a Message on a specific table
+- **sensor/**_(#)_**/temp** - Displays a Message on a specific table
 -  **ledMsg/tables** - Displays a Message on All Tables
 
 ### APIs subscribed to 
