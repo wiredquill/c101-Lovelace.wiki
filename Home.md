@@ -21,6 +21,11 @@
 - sensor/(#)/humidity - Sends sensor temp data out on a channel specific to table number
 - sensor/(#)/pressure - Sends sensor temp data out on a channel specific to table number
 
+## Cameras
+
+- camera/motion/# - When motion is detected
+- camera/image/# - Have a specific Camera take an picture
+
 # Group Overview
 
 ## Display 
