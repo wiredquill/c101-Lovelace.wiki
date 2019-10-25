@@ -9,7 +9,7 @@
 - Integrate Philips Hue Buttons
 - Gyro input - Take input based on tilt of Sensehat
 
-##Advanced Challenges
+## Advanced Challenges
 
 - Can you generate an alert if the the device is moved
 - Can you make it not go off if it's just bumped
