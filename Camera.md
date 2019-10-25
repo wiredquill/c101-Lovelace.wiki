@@ -1,6 +1,12 @@
 # Camera
 
+### API Out 
+
+- camera/motion/# - When motion is detected
+
 ### API In 
+
+- camera/image/# - Have a specific Camera take an picture
 
 ### APIs subscribed to 
 
@@ -17,6 +23,7 @@
 
 ## Advanced Challenges 
 
+- Can you create an API so anyone can take a picture
 - Can you detect a package has been delivered
 - Can you detect people images
 - Can you detect specific objects?
