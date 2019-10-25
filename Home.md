@@ -1,5 +1,7 @@
 # Project overview
 
+#Group Overview
+
 ## Display
 
 ### API In 
@@ -37,6 +39,31 @@
 
 -  **alert/red** - Generate alerts if large change in the environment 
 
+### Challenges 
+
+- Read local Temp/Humidity/Pressure
+- Display local Temp/Humidity/Pressure dashboard Graph
+- Convert Temp for F and add to Dashboard
+- Create a basic API that allows publishes Temp/Humidity/Pressure
+- Create a API that runs on all tables and publishes Temp/Humidity/Pressure
+- Create Dashboard that Displays All Temps
+- Create Dashboard that Displays all sensor data
+- Generate alert if something changes in the environment 
+
+### Advanced Challenges
+Can you store and Display averages
+Can you generate an alert if the Temp gets to high
+
+Learn to read button input
+Send Message based on input
+Create API that allow you to select what information is displayed on screen
+Create API that allow you to select what the 'mode' of the system
+gyro info
+Can you generate an alert if the the device is moved
+
+Can you make it not go off if it's just bumped
+
+Can you move a Pixel across the display based on tilting the sense hat
 
 ## Translate
 
