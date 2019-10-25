@@ -3,32 +3,32 @@
 # APIs
 
 ## Display Led Messages
-- ledMsg/(#) - Displays a Message on a specific table
-- ledMsg/all - Displays a Message on All Tables
+- **ledMsg/**(#) - Displays a Message on a specific table
+- **ledMsg/all** - Displays a Message on All Tables
 
 ## Alerts - Notify  
-- alert/red - Displays a Message with Red background and white text on all displays
-- alert/yellow - Displays a Message with black background and yellow text on all displays
-- alert/green - Displays a Message with Green background and white text on all displays
+- **alert/red **- Displays a Message with Red background and white text on all displays
+- **alert/yellow** - Displays a Message with black background and yellow text on all displays
+- **alert/green** - Displays a Message with Green background and white text on all displays
 
 ## Lights - Change the state of a Light(s)
-- light/all - Turn on/off or change the State of all Lights
-- light/(#) - Turn on/off or change the State of an individual Light
+- **light/all** - Turn on/off or change the State of all Lights
+- **light/(#)** - Turn on/off or change the State of an individual Light
 
 ## Sensor
 
-- sensor/(#)/temp - Sends sensor temp data out on a channel specific to table number
-- sensor/(#)/humidity - Sends sensor temp data out on a channel specific to table number
-- sensor/(#)/pressure - Sends sensor temp data out on a channel specific to table number
+- **sensor/(#)/temp** - Sends sensor temp data out on a channel specific to table number
+- **sensor/(#)/humidity** - Sends sensor temp data out on a channel specific to table number
+- **sensor/(#)/pressure** - Sends sensor temp data out on a channel specific to table number
 
 ## Cameras
 
-- camera/motion/# - When motion is detected
-- camera/image/# - Have a specific Camera take an picture
+- **camera/motion/**# - When motion is detected
+- **camera/image/**# - Have a specific Camera take an picture
 
 ## SUSE Mode
 
---susemode/{on/off} Then enabled everything should react. All Lights should slowly flash bright green, Music Should play from all the Alexa Speakers (one of the SUSE Band's Songs), The LED Displays should play an animation....
+- **susemode/**{on/off} - Then enabled everything should react. All Lights should slowly flash bright green, Music Should play from all the Alexa Speakers (one of the SUSE Band's Songs), The LED Displays should play an animation....
 
 # Group Overview
 
