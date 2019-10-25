@@ -6,6 +6,10 @@
 
 ### APIs subscribed to 
 
+-  **alert/red** - Flash the flights Red (don't loose original state of light)
+-  **alert/yellow** - Flash the flights Yellow (don't loose original state of light)
+-  **alert/green** - Flash the flights Green (don't loose original state of light)
+
 ## Challenges 
 
 ## Advanced Challenges 
