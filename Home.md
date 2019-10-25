@@ -2,6 +2,17 @@
 
 # APIs
 
+## Display Led Messages
+- ledMsg/tables/(#) - Displays a Message on a specific table
+- ledMsg/tables - Displays a Message on All Tables
+
+- alert/red - Displays a Message with Red background and white text on all displays
+- alert/yellow - Displays a Message with black background and yellow text on all displays
+- alert/green - Displays a Message with Green background and white text on all displays
+
+- light/all - Turn on/off or change the State of all Lights
+- light/# - Turn on/off or change the State of an individual Light
+
 # Group Overview
 
 ## Display 
