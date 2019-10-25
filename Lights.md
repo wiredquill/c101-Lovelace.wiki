@@ -22,4 +22,4 @@
 ## Advanced Challenges 
 
 - Set up Scene with lights (in different Zones)
-- Can you automatically change lights based on 
+- Can you automatically change lights based on (Current Genre of Music Playing, other outside forces...)
