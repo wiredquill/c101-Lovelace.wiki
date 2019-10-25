@@ -5,7 +5,8 @@
 - Send Message based on input
 - Create API that allow you to select what information is displayed on screen
 - Create API that allow you to select what the 'mode' of the system
-- gyro info
+- Integrate Philips Hue Buttons
+- Gyro input - Take input based on tilt of Sensehat
 
 ##Advanced Challenges
 
