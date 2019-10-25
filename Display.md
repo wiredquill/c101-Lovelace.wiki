@@ -1,8 +1,8 @@
 # Display
 
 ## API In 
-- **ledMsg/tables/**_(#)_ - Displays a Message on a specific table
--  **ledMsg/tables** - Displays a Message on All Tables
+- **ledMsg/**_(#)_ - Displays a Message on a specific table
+-  **ledMsg/all** - Displays a Message on All Tables
 
 ## APIs subscribed to 
 -  **alert/red** - Displays a Message with Red background and white text on all displays
