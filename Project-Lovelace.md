@@ -11,7 +11,8 @@
 -  **alert/yellow** - Displays a Message with black background and yellow text on all displays
 -  **alert/green** - Displays a Message with Green background and white text on all displays
 
-### Challenges 
+
+***### Challenges 
 - Display Message on Led Screen	Display Simple Message
 - Display change Message on Led Screen	Cover basics including Adding color and scroll speed
 - Display Message on a different table	
@@ -27,8 +28,6 @@
 - Can you make an animated figure on the display
 - Can you move a pixel around the screen based on the joystick movement
 - Can you move a pixel around the display based on the movement of the Sense Hat
-
-
 
 
 
