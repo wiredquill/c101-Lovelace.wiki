@@ -26,17 +26,17 @@
 - Can you create a Green based Alert
 - Can you animate a single pixel running across all of the pixels on the display
 - Can you make an animated figure on the display
-- Can you move a pixel around the screen based on the joystick movement
-- Can you move a pixel around the display based on the movement of the Sense Hat (Work with the Input team)
-
+- Can you move a pixel around the screen based on the joystick movement (Work with the Input team)
+- Can you move a pixel around the display based on the movement of the Sense Hat 
 ## Sensors
 
 ### API Out 
-- **sensor/**_(#)_**/temp** - Displays a Message on a specific table
--  **ledMsg/tables** - Displays a Message on All Tables
+- **sensor/**_(#)_**/temp** - Sends sensor temp data out on a channel specific to table number
+- **sensor/**_(#)_**/humidity** - Sends sensor temp data out on a channel specific to table number
+- **sensor/**_(#)_**/pressure** - Sends sensor temp data out on a channel specific to table number
 
-### APIs subscribed to 
--  **alert/red** - Displays a Message with Red background and white text on all displays
+-  **alert/red** - Generate alerts if large change in the environment 
+
 
 ## Translate
 
