@@ -23,8 +23,8 @@
 
 ## Cameras
 
-- **camera/motion/**# - When motion is detected
-- **camera/image/**# - Have a specific Camera take an picture
+- **camera/motion/**(#) - When motion is detected
+- **camera/image/**(#) - Have a specific Camera take an picture
 
 ## SUSE Mode
 
