@@ -28,7 +28,7 @@
 
 ## SUSE Mode
 
-- **susemode/**{on/off} - Then enabled everything should react. All Lights should slowly flash bright green, Music Should play from all the Alexa Speakers (one of the SUSE Band's Songs), The LED Displays should play an animation....
+- **susemode/**{on/off} - When enabled everything should react. All Lights should slowly flash bright green, Music Should play from all the Alexa Speakers (one of the SUSE Band's Songs), The LED Displays should play an animation....
 
 # Group Overview
 
