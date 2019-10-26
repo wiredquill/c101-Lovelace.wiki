@@ -2,9 +2,15 @@
 
 # APIs
 
+## Display Message
+
+- **msg/** - Displays on all devices that can output text. *No formatting on a msg - it is just plain text
+
 ## Display Led Messages
-- **ledMsg/**(#) - Displays a Message on a specific table
+- **ledMsg/**(#) - Displays a Message on a specific table. *Optional formation information can be included in Msg 
 - **ledMsg/all** - Displays a Message on All Tables
+
+
 
 ## Alerts - Notify  
 - **alert/red **- Displays a Message with Red background and white text on all displays
