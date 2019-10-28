@@ -44,9 +44,9 @@ Project Wiki - https://github.com/wiredquill/c101-display/wiki
 GitHub Project - https://github.com/wiredquill/c101-display
 
 ## Sensors 
-Project Wiki - https://github.com/wiredquill/c101-c101-lights/wiki
+Project Wiki - https://github.com/wiredquill/c101-c101-sensors/wiki
 
-GitHub Project - https://github.com/wiredquill/c101-lights
+GitHub Project - https://github.com/wiredquill/c101-sensors
 
 ## Input 
 Project Wiki - https://github.com/wiredquill/c101-c101-input/wiki
