@@ -86,6 +86,8 @@ GitHub Project - https://github.com/wiredquill/c101-amazon
 ## Weather 
 [https://github.com/wiredquill/cd101-docker/wiki/Weather](https://github.com/wiredquill/cd101-docker/wiki/Weather)
 
+GitHub Project - https://github.com/wiredquill/c101-weather
+
 ## Cameras 
 [https://github.com/wiredquill/cd101-docker/wiki/Camera](https://github.com/wiredquill/cd101-docker/wiki/Camera)
 
