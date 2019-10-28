@@ -46,34 +46,53 @@ GitHub Project - https://github.com/wiredquill/c101-display
 ## Sensors 
 [https://github.com/wiredquill/cd101-docker/wiki/Sensors](https://github.com/wiredquill/cd101-docker/wiki/Sensors)
 
+GitHub Project - https://github.com/wiredquill/c101-lights
+
 ## Input 
 [https://github.com/wiredquill/cd101-docker/wiki/Input](https://github.com/wiredquill/cd101-docker/wiki/Input)
+
+GitHub Project - https://github.com/wiredquill/c101-input
 
 ## Translate 
 [https://github.com/wiredquill/cd101-docker/wiki/Translate](https://github.com/wiredquill/cd101-docker/wiki/Translate) 
 
+GitHub Project - https://github.com/wiredquill/c101-translate
+
 ## Lights 
 [https://github.com/wiredquill/cd101-docker/wiki/Lights](https://github.com/wiredquill/cd101-docker/wiki/Lights)
+
+GitHub Project - https://github.com/wiredquill/c101-lights
 
 ## Social 
 [https://github.com/wiredquill/cd101-docker/wiki/Social](https://github.com/wiredquill/cd101-docker/wiki/Social)
 
+GitHub Project - https://github.com/wiredquill/c101-social
+
 ## News 
 [https://github.com/wiredquill/cd101-docker/wiki/News](https://github.com/wiredquill/cd101-docker/wiki/News) 
+
+GitHub Project - https://github.com/wiredquill/c101-news
 
 ## Calendar/Mail 
 [https://github.com/wiredquill/cd101-docker/wiki/Calendar](https://github.com/wiredquill/cd101-docker/wiki/Calendar)
 
+GitHub Project - https://github.com/wiredquill/c101-calendar
+
 ## Amazon Alexa/Echo 
 [https://github.com/wiredquill/cd101-docker/wiki/Alexa](https://github.com/wiredquill/cd101-docker/wiki/Alexa)
+
+GitHub Project - https://github.com/wiredquill/c101-amazon
 
 ## Weather 
 [https://github.com/wiredquill/cd101-docker/wiki/Weather](https://github.com/wiredquill/cd101-docker/wiki/Weather)
 
-## Camera 
+## Cameras 
 [https://github.com/wiredquill/cd101-docker/wiki/Camera](https://github.com/wiredquill/cd101-docker/wiki/Camera)
+
+GitHub Project - https://github.com/wiredquill/c101-cameras
 
 ## Dashboard/Grafana/Prometheus 
 [https://github.com/wiredquill/cd101-docker/wiki/Dashboard](https://github.com/wiredquill/cd101-docker/wiki/Dashboard)
 
+GitHub Project - https://github.com/wiredquill/c101-dashboard
 
