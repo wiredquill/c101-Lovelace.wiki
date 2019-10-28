@@ -44,12 +44,12 @@ Project Wiki - https://github.com/wiredquill/c101-display/wiki
 GitHub Project - https://github.com/wiredquill/c101-display
 
 ## Sensors 
-Project Wiki - https://github.com/wiredquill/c101-c101-sensors/wiki
+Project Wiki - https://github.com/wiredquill/c101-sensors/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-sensors
 
 ## Input 
-Project Wiki - https://github.com/wiredquill/c101-c101-input/wiki
+Project Wiki - https://github.com/wiredquill/c101-input/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-input
 
@@ -59,17 +59,17 @@ Project Wiki - https://github.com/wiredquill/c101-translate/wiki
 GitHub Project - https://github.com/wiredquill/c101-translate
 
 ## Lights 
-Project Wiki - https://github.com/wiredquill/c101-c101-lights/wiki
+Project Wiki - https://github.com/wiredquill/c101-lights/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-lights
 
 ## Social 
-Project Wiki - https://github.com/wiredquill/c101-c101-social/wiki
+Project Wiki - https://github.com/wiredquill/c101-social/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-social
 
 ## News 
-Project Wiki - https://github.com/wiredquill/c101-c101-news/wiki
+Project Wiki - https://github.com/wiredquill/c101-news/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-news
 
