@@ -41,6 +41,8 @@
 ## Display 
 [https://github.com/wiredquill/cd101-docker/wiki/Display](https://github.com/wiredquill/cd101-docker/wiki/Display)
 
+GitHub Project - https://github.com/wiredquill/c101-display
+
 ## Sensors 
 [https://github.com/wiredquill/cd101-docker/wiki/Sensors](https://github.com/wiredquill/cd101-docker/wiki/Sensors)
 
