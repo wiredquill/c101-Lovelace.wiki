@@ -39,62 +39,62 @@
 # Group Overview
 
 ## Display 
-[https://github.com/wiredquill/cd101-docker/wiki/Display](https://github.com/wiredquill/cd101-docker/wiki/Display)
+Project Wiki - https://github.com/wiredquill/c101-display/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-display
 
 ## Sensors 
-[https://github.com/wiredquill/cd101-docker/wiki/Sensors](https://github.com/wiredquill/cd101-docker/wiki/Sensors)
+Project Wiki - https://github.com/wiredquill/c101-c101-lights/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-lights
 
 ## Input 
-[https://github.com/wiredquill/cd101-docker/wiki/Input](https://github.com/wiredquill/cd101-docker/wiki/Input)
+Project Wiki - https://github.com/wiredquill/c101-c101-input/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-input
 
 ## Translate 
-[https://github.com/wiredquill/cd101-docker/wiki/Translate](https://github.com/wiredquill/cd101-docker/wiki/Translate) 
+Project Wiki - https://github.com/wiredquill/c101-translate/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-translate
 
 ## Lights 
-[https://github.com/wiredquill/cd101-docker/wiki/Lights](https://github.com/wiredquill/cd101-docker/wiki/Lights)
+Project Wiki - https://github.com/wiredquill/c101-c101-lights/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-lights
 
 ## Social 
-[https://github.com/wiredquill/cd101-docker/wiki/Social](https://github.com/wiredquill/cd101-docker/wiki/Social)
+Project Wiki - https://github.com/wiredquill/c101-c101-social/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-social
 
 ## News 
-[https://github.com/wiredquill/cd101-docker/wiki/News](https://github.com/wiredquill/cd101-docker/wiki/News) 
+Project Wiki - https://github.com/wiredquill/c101-c101-news/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-news
 
 ## Calendar/Mail 
-[https://github.com/wiredquill/cd101-docker/wiki/Calendar](https://github.com/wiredquill/cd101-docker/wiki/Calendar)
+Project Wiki - https://github.com/wiredquill/c101-calendar/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-calendar
 
 ## Amazon Alexa/Echo 
-[https://github.com/wiredquill/cd101-docker/wiki/Alexa](https://github.com/wiredquill/cd101-docker/wiki/Alexa)
+Project Wiki - https://github.com/wiredquill/c101-amazon/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-amazon
 
 ## Weather 
-[https://github.com/wiredquill/cd101-docker/wiki/Weather](https://github.com/wiredquill/cd101-docker/wiki/Weather)
+Project Wiki - https://github.com/wiredquill/c101-weather/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-weather
 
 ## Cameras 
-[https://github.com/wiredquill/cd101-docker/wiki/Camera](https://github.com/wiredquill/cd101-docker/wiki/Camera)
+Project Wiki - https://github.com/wiredquill/c101-cameras/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-cameras
 
 ## Dashboard/Grafana/Prometheus 
-[https://github.com/wiredquill/cd101-docker/wiki/Dashboard](https://github.com/wiredquill/cd101-docker/wiki/Dashboard)
+Project Wiki - https://github.com/wiredquill/c101-dashboard/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-dashboard
 
