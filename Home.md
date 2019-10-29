@@ -43,58 +43,81 @@ Project Wiki - https://github.com/wiredquill/c101-display/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-display
 
+Project Leader - Rick Ashford w/ Fred Langen 
+
 ## Sensors 
 Project Wiki - https://github.com/wiredquill/c101-sensors/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-sensors
+
+Project Leader - Jonas Forsberg
 
 ## Input 
 Project Wiki - https://github.com/wiredquill/c101-input/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-input
 
+Project Leader - Niel Bornstein
+
 ## Translate 
 Project Wiki - https://github.com/wiredquill/c101-translate/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-translate
+
+Project Leader - Patrick Swartz
 
 ## Lights 
 Project Wiki - https://github.com/wiredquill/c101-lights/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-lights
 
+Project Leader - Brian Six
+
 ## Social 
 Project Wiki - https://github.com/wiredquill/c101-social/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-social
+
+Project Leader - Rodolfo Bejarano
 
 ## News 
 Project Wiki - https://github.com/wiredquill/c101-news/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-news
 
+Project Leader - 
+
 ## Calendar/Mail 
 Project Wiki - https://github.com/wiredquill/c101-calendar/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-calendar
+
+Project Leader - Dwain Sims
 
 ## Amazon Alexa/Echo 
 Project Wiki - https://github.com/wiredquill/c101-amazon/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-amazon
 
+Project Leader - Craig Liddle
+
 ## Weather 
 Project Wiki - https://github.com/wiredquill/c101-weather/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-weather
+
+Project Leader - Nathan Nelson
 
 ## Cameras 
 Project Wiki - https://github.com/wiredquill/c101-cameras/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-cameras
 
+Project Leader - Peter Andersson
+
 ## Dashboard/Grafana/Prometheus 
 Project Wiki - https://github.com/wiredquill/c101-dashboard/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-dashboard
 
+Project Leader - Jeff Lindholm
