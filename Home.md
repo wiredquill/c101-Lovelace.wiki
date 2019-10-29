@@ -85,7 +85,7 @@ Project Wiki - https://github.com/wiredquill/c101-news/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-news
 
-Project Leader - 
+Project Leader - Michael Carrington
 
 ## Calendar/Mail 
 Project Wiki - https://github.com/wiredquill/c101-calendar/wiki
