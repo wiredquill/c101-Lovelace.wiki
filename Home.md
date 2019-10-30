@@ -50,7 +50,7 @@ Project Wiki - https://github.com/wiredquill/c101-sensors/wiki
 
 GitHub Project - https://github.com/wiredquill/c101-sensors
 
-Project Leader - Jonas Forsberg
+Project Leader - Jonas Forsberg w/ Dan Hodge
 
 ## Input 
 Project Wiki - https://github.com/wiredquill/c101-input/wiki
