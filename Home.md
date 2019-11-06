@@ -13,7 +13,7 @@
 
 
 ## Alerts - Notify  
-- **alert/red **- Displays a Message with Red background and white text on all displays
+- **alert/red** - Displays a Message with Red background and white text on all displays
 - **alert/yellow** - Displays a Message with black background and yellow text on all displays
 - **alert/green** - Displays a Message with Green background and white text on all displays
 
