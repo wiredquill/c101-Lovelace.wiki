@@ -7,7 +7,7 @@
 - **msg/** - Displays on all devices that can output text. *No formatting on a msg - it is just plain text
 
 ## Display Led Messages
-- **ledMsg/table-**# - (ex: ledMsg/table-1) Displays a Message on a specific table. *Optional formation information can be included in Msg 
+- **ledMsg/table-**# - (ex: ledMsg/table-1) Displays a Message on a specific table. *Optional formation information can be included in Msg
 - **ledMsg/all** - Displays a Message on All Tables
 
 
